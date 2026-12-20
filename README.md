@@ -58,7 +58,7 @@ message. Nothing is silently simulated. To use a different email provider, chang
 Search the code for `PRE-LAUNCH` and `data-placeholder`.
 
 - [ ] **Logo**: the header, footer and about panel use a temporary text lockup in Libre Baskerville. Replace with the approved SVG/PNG.
-- [ ] **Services**: the six services are proposed categories. Remove any that Harding does not offer, in both the services list and the form's select options, and in `SERVICES` in `api/enquiry.js`.
+- [x] **Services**: confirmed list in place. If it changes, update the services list, the form's select options and `SERVICES` in `api/enquiry.js` together.
 - [ ] **About copy**: replace with approved founder copy. Add experience and qualifications only once verified.
 - [ ] **Imagery**: the hero uses a brand-led line illustration and the about section uses a navy brand panel. Swap in authentic founder, office or North Wales photography when available (`<img>` with width/height, alt text, `loading="lazy"` below the fold, and WebP/AVIF sources).
 - [ ] **Contact details**: add the confirmed email and telephone (as `mailto:`/`tel:` links) in the contact section and footer, and remove `data-placeholder`.

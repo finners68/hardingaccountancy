@@ -32,6 +32,11 @@
     document.addEventListener("click", function (e) {
       if (toggle.getAttribute("aria-expanded") === "true" && !nav.contains(e.target) && !toggle.contains(e.target)) {
         setMenu(false);
+
+    // "Enquire" links preselect the matching service in the form.
+    var service = link.getAttribute("data-service");
+    var select = document.getElementById("service");
+    if (service && select) select.value = service;
       }
     });
     desktop.addEventListener("change", function () { setMenu(false); });
@@ -46,6 +51,11 @@
     if (!target) return;
 
     setMenu(false);
+
+    // "Enquire" links preselect the matching service in the form.
+    var service = link.getAttribute("data-service");
+    var select = document.getElementById("service");
+    if (service && select) select.value = service;
 
     // "#top" is the header; send focus to the start of the page content instead.
     var focusTarget = id === "top" ? document.getElementById("main") : target;

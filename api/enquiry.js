@@ -15,12 +15,12 @@
 const LIMITS = { name: 120, email: 200, phone: 40, business: 160, service: 80, message: 3000 };
 const SERVICES = new Set([
   "",
-  "Accounts preparation",
-  "Bookkeeping",
-  "Tax returns and planning",
-  "VAT support",
-  "Payroll",
-  "Business advice and consulting",
+  "Accounts & year end",
+  "Tax returns",
+  "Payroll & PAYE",
+  "VAT",
+  "Company formations",
+  "Business advice",
   "Something else",
 ]);
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;

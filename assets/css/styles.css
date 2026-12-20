@@ -499,11 +499,17 @@ main:focus { outline: none; }
   border-top: 1px solid var(--navy-900);
 }
 .service {
-  padding: var(--s-4) 0 var(--s-5);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: var(--s-4) 0 var(--s-4);
   border-bottom: 1px solid var(--border);
 }
 .service h3 { margin-bottom: var(--s-2); overflow-wrap: anywhere; hyphens: auto; }
-.service p { color: var(--slate); max-width: 52ch; }
+/* Push the enquire link to the bottom so links line up across a row. */
+.service-link { margin-top: auto; }
+.service p { color: var(--slate); max-width: 52ch; margin-bottom: var(--s-2); }
+.service-link { font-size: 15px; }
 
 @media (min-width: 768px) {
   .service-list { grid-template-columns: repeat(2, 1fr); column-gap: var(--s-6); }
@@ -511,7 +517,6 @@ main:focus { outline: none; }
 @media (min-width: 1024px) {
   .service-list { grid-template-columns: repeat(3, 1fr); column-gap: var(--s-6); }
   .service { padding: var(--s-5) 0 var(--s-6); }
-  .service h3 { min-height: 2.4em; } /* keep descriptions aligned across a row */
 }
 
 /* ---------- About ---------- */
