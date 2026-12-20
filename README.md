@@ -6,7 +6,8 @@ There is no build step. It is plain HTML, CSS and JavaScript, plus one serverles
 ## Structure
 
 ```
-index.html            Single page: header, hero, values, services, about, contact, footer
+index.html            Home: header, hero, values, services, about summary, contact, footer
+about.html            About us: founder intro, how we work, who we help, qualifications, call to action
 privacy.html          Draft privacy policy (awaiting approved wording)
 assets/css/styles.css Design tokens and all styles (mobile first: 640 / 768 / 1024px)
 assets/js/main.js     Mobile menu, in-page link focus handling, form validation and submission
@@ -59,7 +60,7 @@ Search the code for `PRE-LAUNCH` and `data-placeholder`.
 
 - [ ] **Logo**: a temporary logo (H monogram + wordmark, lettering outlined from Libre Baskerville) is in `assets/img`. Replace `logo-navy.svg`, `logo-ivory.svg` and `favicon.svg` with the approved artwork, keeping the file names.
 - [x] **Services**: confirmed list in place. If it changes, update the services list, the form's select options and `SERVICES` in `api/enquiry.js` together.
-- [ ] **About copy**: replace with approved founder copy. Add experience and qualifications only once verified.
+- [ ] **About copy**: `about.html` has sample founder text (marked "Sample text"), a photo placeholder and a qualifications placeholder. Replace with the founder's own name, photo and story; add qualifications only once verified, or remove that section.
 - [ ] **Imagery**: the hero uses a brand-led line illustration and the about section uses a navy brand panel. Swap in authentic founder, office or North Wales photography when available (`<img>` with width/height, alt text, `loading="lazy"` below the fold, and WebP/AVIF sources).
 - [ ] **Contact details**: telephone (07487 599589) and service area (North Wales) are in. Still to add: the business email, as a `mailto:` link in the contact section and footer (remove `data-placeholder`).
 - [ ] **Privacy policy**: replace the draft in `privacy.html` with approved wording and remove `noindex`.
