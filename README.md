@@ -56,14 +56,14 @@ message. Nothing is silently simulated. To use a different email provider, chang
 
 ## Placeholders to replace before launch
 
-Search the code for `PRE-LAUNCH` and `data-placeholder`.
+The site is presentable as it stands. These items are still worth finishing:
 
 - [ ] **Logo**: a temporary logo (H monogram + wordmark, lettering outlined from Libre Baskerville) is in `assets/img`. Replace `logo-navy.svg`, `logo-ivory.svg` and `favicon.svg` with the approved artwork, keeping the file names.
 - [x] **Services**: confirmed list in place. If it changes, update the services list, the form's select options and `SERVICES` in `api/enquiry.js` together.
-- [ ] **About copy**: `about.html` has sample founder text (marked "Sample text"), a photo placeholder and a qualifications placeholder. Replace with the founder's own name, photo and story; add qualifications only once verified, or remove that section.
+- [ ] **About copy**: `about.html` uses general wording and a navy brand panel. Add the founder's name, photo and story when ready, and a qualifications section only once verified.
 - [ ] **Imagery**: the hero uses a brand-led line illustration and the about section uses a navy brand panel. Swap in authentic founder, office or North Wales photography when available (`<img>` with width/height, alt text, `loading="lazy"` below the fold, and WebP/AVIF sources).
-- [ ] **Contact details**: telephone (07487 599589) and service area (North Wales) are in. Still to add: the business email, as a `mailto:` link in the contact section and footer (remove `data-placeholder`).
-- [ ] **Privacy policy**: replace the draft in `privacy.html` with approved wording and remove `noindex`.
+- [ ] **Contact details**: telephone (07487 599589) and service area (North Wales) are in. Still to add: the business email, as a `mailto:` link in the contact section and footer of `index.html` and `about.html`.
+- [ ] **Privacy policy**: `privacy.html` has general wording. Review it against how the business actually handles personal data.
 - [ ] **Regulatory information**: add registration or professional body details in the footer only once supplied and verified.
 - [ ] **Social metadata**: add the live URL (`og:url`, canonical link) and a 1200×630 share image.
 - [ ] **Structured data**: `AccountingService` JSON-LD with name, telephone and area served is in `index.html`. Add the email and URL once confirmed.

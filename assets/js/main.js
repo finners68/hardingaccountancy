@@ -208,7 +208,7 @@
         showStatus(
           "error",
           "Sorry, your enquiry could not be sent.",
-          " Please try again in a moment. If the problem continues, contact us by email or telephone."
+          " Please try again in a moment, or call us on 07487 599589."
         );
       })
       .then(function () { setSubmitting(false); });
