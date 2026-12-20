@@ -61,10 +61,10 @@ Search the code for `PRE-LAUNCH` and `data-placeholder`.
 - [x] **Services**: confirmed list in place. If it changes, update the services list, the form's select options and `SERVICES` in `api/enquiry.js` together.
 - [ ] **About copy**: replace with approved founder copy. Add experience and qualifications only once verified.
 - [ ] **Imagery**: the hero uses a brand-led line illustration and the about section uses a navy brand panel. Swap in authentic founder, office or North Wales photography when available (`<img>` with width/height, alt text, `loading="lazy"` below the fold, and WebP/AVIF sources).
-- [ ] **Contact details**: add the confirmed email and telephone (as `mailto:`/`tel:` links) in the contact section and footer, and remove `data-placeholder`.
+- [ ] **Contact details**: telephone (07487 599589) and service area (North Wales) are in. Still to add: the business email, as a `mailto:` link in the contact section and footer (remove `data-placeholder`).
 - [ ] **Privacy policy**: replace the draft in `privacy.html` with approved wording and remove `noindex`.
 - [ ] **Regulatory information**: add registration or professional body details in the footer only once supplied and verified.
 - [ ] **Social metadata**: add the live URL (`og:url`, canonical link) and a 1200×630 share image.
-- [ ] **Structured data**: add `LocalBusiness` JSON-LD using verified details only.
+- [ ] **Structured data**: `AccountingService` JSON-LD with name, telephone and area served is in `index.html`. Add the email and URL once confirmed.
 - [ ] Configure the email variables and test a successful submission and a failed one.
 - [ ] Check keyboard navigation, focus indicators and contrast; test at 375, 768 and 1440px.
