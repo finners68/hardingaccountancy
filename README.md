@@ -1,0 +1,70 @@
+# Harding Accounting & Consulting website
+
+A lightweight, static single-page website for Harding Accounting & Consulting, built from `DESIGN.md`.
+There is no build step. It is plain HTML, CSS and JavaScript, plus one serverless function for the enquiry form.
+
+## Structure
+
+```
+index.html            Single page: header, hero, values, services, about, contact, footer
+privacy.html          Draft privacy policy (awaiting approved wording)
+assets/css/styles.css Design tokens and all styles (mobile first: 640 / 768 / 1024px)
+assets/js/main.js     Mobile menu, in-page link focus handling, form validation and submission
+assets/fonts/         Self-hosted Libre Baskerville and Inter (SIL Open Font License)
+assets/img/           Favicon
+api/enquiry.js        POST /api/enquiry: server-side validation, spam checks, sends email via Resend
+tests/                Tests for the enquiry endpoint (`npm test`)
+```
+
+## Running locally
+
+To view the page:
+
+```bash
+npm run serve
+```
+
+To run the site with the enquiry endpoint, use the [Vercel CLI](https://vercel.com/docs/cli):
+
+```bash
+npm run dev
+```
+
+Run the endpoint tests (Node 18+):
+
+```bash
+npm test
+```
+
+## Enquiry form
+
+The form posts JSON to `/api/enquiry`. The function validates every field on the server, rejects
+likely spam (a hidden honeypot field, a minimum fill time, and a link count) and emails the enquiry
+using [Resend](https://resend.com). Set these environment variables in the hosting dashboard.
+Never commit them:
+
+| Variable | Purpose |
+| --- | --- |
+| `RESEND_API_KEY` | Resend API key |
+| `ENQUIRY_TO_EMAIL` | Confirmed business inbox that receives enquiries |
+| `ENQUIRY_FROM_EMAIL` | Verified sender, e.g. `Harding website <website@your-domain>` |
+
+Until they are set, the endpoint returns an error and the visitor sees a clear "could not be sent"
+message. Nothing is silently simulated. To use a different email provider, change `sendEmail()` in
+`api/enquiry.js`. To host somewhere other than Vercel, adapt the handler signature for that platform.
+
+## Placeholders to replace before launch
+
+Search the code for `PRE-LAUNCH` and `data-placeholder`.
+
+- [ ] **Logo**: the header, footer and about panel use a temporary text lockup in Libre Baskerville. Replace with the approved SVG/PNG.
+- [ ] **Services**: the six services are proposed categories. Remove any that Harding does not offer, in both the services list and the form's select options, and in `SERVICES` in `api/enquiry.js`.
+- [ ] **About copy**: replace with approved founder copy. Add experience and qualifications only once verified.
+- [ ] **Imagery**: the hero uses a brand-led line illustration and the about section uses a navy brand panel. Swap in authentic founder, office or North Wales photography when available (`<img>` with width/height, alt text, `loading="lazy"` below the fold, and WebP/AVIF sources).
+- [ ] **Contact details**: add the confirmed email and telephone (as `mailto:`/`tel:` links) in the contact section and footer, and remove `data-placeholder`.
+- [ ] **Privacy policy**: replace the draft in `privacy.html` with approved wording and remove `noindex`.
+- [ ] **Regulatory information**: add registration or professional body details in the footer only once supplied and verified.
+- [ ] **Social metadata**: add the live URL (`og:url`, canonical link) and a 1200×630 share image.
+- [ ] **Structured data**: add `LocalBusiness` JSON-LD using verified details only.
+- [ ] Configure the email variables and test a successful submission and a failed one.
+- [ ] Check keyboard navigation, focus indicators and contrast; test at 375, 768 and 1440px.

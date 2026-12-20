@@ -1,0 +1,13 @@
+{
+  "name": "harding-website",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Website for Harding Accounting & Consulting",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "dev": "vercel dev",
+    "serve": "npx --yes serve .",
+    "test": "node --test tests/*.test.js"
+  }
+}
